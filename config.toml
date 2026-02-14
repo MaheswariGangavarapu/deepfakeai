@@ -1,0 +1,19 @@
+[client]
+showErrorDetails = true
+showSiderbarNavigation = true
+
+[logger]
+level = "error"
+
+[server]
+port = 8501
+headless = false
+runOnSave = false
+maxUploadSize = 500
+
+[theme]
+primaryColor = "#FF6B6B"
+backgroundColor = "#F8F9FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#262730"
+font = "sans serif"
